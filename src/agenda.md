@@ -1,22 +1,9 @@
 ---
 title: "Agenda internacional"
-date: 2026-11-01
+date: 2026-12-01
 layout: article.njk
 tags: agenda
 ---
-
-<details open>
-<summary>NOVIEMBRE</summary>
-
-* 3/11 - Opeth @ Teatro Gran Rivadavia
-* 14/11 - Nocturnal Depression @ Uniclub
-* ~~14/11 - Warhammer @ Club Cultural BULA~~ _(postergado)_
-* 15/11 - Opera IX @ Marquee Session Live
-* 20/11 - Saratoga @ El Teatrito
-* 25/11 - My Dying Bride @ El Teatrito
-* 28/11 - A Perfect Circle / Puscifer @ Estadio Malvinas Argentinas
-
-</details>
 
 <details open>
 <summary>DICIEMBRE</summary>
@@ -61,7 +48,28 @@ tags: agenda
 
 </details>
 
+
+<details>
+<summary>MARZO 2027</summary>
+
+* 7/3 - Epica / Rhapsody @ Estadio Malvinas Argentinas
+* 7/3 - Cavalera @ Teatro Flores
+
 *Anteriores*
+
+<details>
+<summary>NOVIEMBRE 26</summary>
+
+* 3/11 - Opeth @ Teatro Gran Rivadavia
+* 14/11 - Nocturnal Depression @ Uniclub
+* ~~14/11 - Warhammer @ Club Cultural BULA~~ _(postergado)_
+* 15/11 - Opera IX @ Marquee Session Live
+* 20/11 - Saratoga @ El Teatrito
+* 25/11 - My Dying Bride @ El Teatrito
+* 28/11 - A Perfect Circle / Puscifer @ Estadio Malvinas Argentinas
+
+</details>
+
 
 <details>
 <summary>OCTUBRE 26</summary>
@@ -194,9 +202,6 @@ tags: agenda
 
 
 
-MARZO 2027
-7/3 - Epica / Rhapsody  @ Estadio Malvinas Argentinas
-7/3 - Cavalera @ Teatro Flores
 
 ABRIL 2027
 16/4 - Wildhearts @ Liverpool Club
