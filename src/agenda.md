@@ -15,7 +15,7 @@ tags: agenda
 * 4/12 - Dying Fetus @ El Teatrito
 * 5/12 - Fossilization @ Club V
 * 8/12 - Myrath @ Arena Sur
-* 10/12 - Slaughter To Previal @ Groove
+* 10/12 - Slaughter To Prevail @ Groove
 * 14/12 - Slayer / Kreator / Avernal @ Movistar Arena
 * 15/12 - Charlotte Wessels @ El Teatrito
 * 16/12 - Ellende / Thyrfing @ Uniclub
@@ -43,6 +43,7 @@ tags: agenda
 <summary>FEBRERO 2027</summary>
 
 * 5/2 - Mortification @ Uniclub
+* 14/2 - Biohazard @ Teatro Flores
 * 17/2 - Alcest @ Uniclub
 * 18/2 - Hirax @ Uniclub
 * 27/2 - Saor @ C.C. Bula
@@ -56,6 +57,8 @@ tags: agenda
 
 * 7/3 - Epica / Rhapsody @ Estadio Malvinas Argentinas
 * 7/3 - Cavalera @ Teatro Flores
+* 8/3 - Arch Enemy @ Teatro Flores
+* 27/3 - Vomitory @ Uniclub
 
 *Anteriores*
 
