@@ -11,7 +11,9 @@ tags: agenda
 * 1/12 - Testament / Municipal Waste / Immolation @ Teatro Flores
 * 1/12 - Tarja @ Teatro Coliseo
 * 1/12 - Babymetal @ Movistar Arena
+* 3/12 - Tarja @ Teatro Broadway (Rosario)
 * 4/12 - Dying Fetus @ El Teatrito
+* 5/12 - Fossilization @ Club V
 * 8/12 - Myrath @ Arena Sur
 * 10/12 - Slaughter To Previal @ Groove
 * 14/12 - Slayer / Kreator / Avernal @ Movistar Arena
