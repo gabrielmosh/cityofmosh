@@ -23,9 +23,9 @@ tags: agenda
 
 * 1/12 - Testament / Municipal Waste / Immolation @ Teatro Flores
 * 1/12 - Tarja @ Teatro Coliseo
+* 1/12 - Babymetal @ Movistar Arena
 * 4/12 - Dying Fetus @ El Teatrito
 * 8/12 - Myrath @ Arena Sur
-* 10/12 - Deep Purple @ Movistar Arena
 * 10/12 - Slaughter To Previal @ Groove
 * 14/12 - Slayer / Kreator / Avernal @ Movistar Arena
 * 15/12 - Charlotte Wessels @ El Teatrito
