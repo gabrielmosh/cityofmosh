@@ -48,6 +48,7 @@ tags: agenda
 * 18/2 - Hirax @ Uniclub
 * 27/2 - Saor @ C.C. Bula
 * 27/2 - Eleine @ El Teatrito
+* 28/2 - Overkill @ El Teatrito
 
 </details>
 
@@ -211,6 +212,7 @@ tags: agenda
 ABRIL 2027
 16/4 - Wildhearts @ Liverpool Club
 19/4 - Hammerfall @ Teatro Flores
+21/4 - Beast in Black @ Teatro Flores
 22/4 - Kanonenfieber @ El Teatrito
 22/4 - Quiet Riot @ Teatro Flores
 25/4 - Floor Jansen @ Teatro Flores
