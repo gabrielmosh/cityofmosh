@@ -39,7 +39,7 @@ tags: agenda
 </details>
 
 
-<details>
+<details open>
 <summary>FEBRERO 2027</summary>
 
 * 5/2 - Mortification @ Uniclub
@@ -50,8 +50,7 @@ tags: agenda
 * 27/2 - Eleine @ El Teatrito
 * 28/2 - Overkill @ El Teatrito
 
-</details>
-
+</details open>
 
 <details>
 <summary>MARZO 2027</summary>
@@ -60,6 +59,37 @@ tags: agenda
 * 7/3 - Cavalera @ Teatro Flores
 * 8/3 - Arch Enemy @ Teatro Flores
 * 27/3 - Vomitory @ Uniclub
+
+</details>
+
+<details open>
+<summary>ABRIL 2027</summary>
+
+* 16/4 - Wildhearts @ Liverpool Club
+* 18/4 - Till Lindemann @ Estadio Obras
+* 19/4 - Hammerfall @ Teatro Flores
+* 21/4 - Beast in Black @ Teatro Flores
+* 22/4 - Kanonenfieber @ El Teatrito
+* 22/4 - Quiet Riot @ Teatro Flores
+* 25/4 - Floor Jansen @ Teatro Flores
+* 26/4 - KK's Priest / Tailgunner @ Teatro Flores
+
+</details>
+
+<!--
+
+MAYO 2027
+4/5 - Soen?
+4/5 - Rhapsody of Fire / Masterplan @ Uniclub
+
+JUNIO 2027
+12/6 - Rhapsody of Fire @ C Art Media
+
+SEPTIEMBRE 2027
+9/9 - Slipknot / Manson / Hatebreed
+
+-->
+
 
 *Anteriores*
 
@@ -202,25 +232,3 @@ tags: agenda
 * 30/4 - Megadeth @ Tecnópolis
 
 </details>
-<!--
-
-
-
-
-
-
-ABRIL 2027
-16/4 - Wildhearts @ Liverpool Club
-19/4 - Hammerfall @ Teatro Flores
-21/4 - Beast in Black @ Teatro Flores
-22/4 - Kanonenfieber @ El Teatrito
-22/4 - Quiet Riot @ Teatro Flores
-25/4 - Floor Jansen @ Teatro Flores
-26/4 - KK's Priest / Tailgunner @ Teatro Flores
-
-MAYO 2027
-4/5 - Soen?
-4/5 - Rhapsody of Fire / Masterplan @ Uniclub
-
-
--->
