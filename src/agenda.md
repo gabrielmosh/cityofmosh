@@ -11,9 +11,11 @@ tags: agenda
 * 1/12 - Testament / Municipal Waste / Immolation @ Teatro Flores
 * 1/12 - Tarja @ Teatro Coliseo
 * 1/12 - Babymetal @ Movistar Arena
+* 3/12 - Tarja @ Teatro Broadway (Rosario)
 * 4/12 - Dying Fetus @ El Teatrito
+* 5/12 - Fossilization @ Club V
 * 8/12 - Myrath @ Arena Sur
-* 10/12 - Slaughter To Previal @ Groove
+* 10/12 - Slaughter To Prevail @ Groove
 * 14/12 - Slayer / Kreator / Avernal @ Movistar Arena
 * 15/12 - Charlotte Wessels @ El Teatrito
 * 16/12 - Ellende / Thyrfing @ Uniclub
@@ -41,10 +43,12 @@ tags: agenda
 <summary>FEBRERO 2027</summary>
 
 * 5/2 - Mortification @ Uniclub
+* 14/2 - Biohazard @ Teatro Flores
 * 17/2 - Alcest @ Uniclub
 * 18/2 - Hirax @ Uniclub
 * 27/2 - Saor @ C.C. Bula
 * 27/2 - Eleine @ El Teatrito
+* 28/2 - Overkill @ El Teatrito
 
 </details>
 
@@ -54,6 +58,8 @@ tags: agenda
 
 * 7/3 - Epica / Rhapsody @ Estadio Malvinas Argentinas
 * 7/3 - Cavalera @ Teatro Flores
+* 8/3 - Arch Enemy @ Teatro Flores
+* 27/3 - Vomitory @ Uniclub
 
 *Anteriores*
 
@@ -206,6 +212,7 @@ tags: agenda
 ABRIL 2027
 16/4 - Wildhearts @ Liverpool Club
 19/4 - Hammerfall @ Teatro Flores
+21/4 - Beast in Black @ Teatro Flores
 22/4 - Kanonenfieber @ El Teatrito
 22/4 - Quiet Riot @ Teatro Flores
 25/4 - Floor Jansen @ Teatro Flores
