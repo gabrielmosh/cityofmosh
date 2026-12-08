@@ -3,7 +3,7 @@ title: "Cobertura: Benediction en Uniclub (30-10-2026)"
 date: 2026-11-13
 layout: article.njk
 image: "/assets/images/shows/2026/benediction-uniclub.webp"
-tags: ["portada", "cobertura"]
+tags: ["portada", "show", "cobertura"]
 ---
 
 Cuando se anunció que Dave Ingram dejaba **Benediction** por problemas de salud y que **Kam Lee** lo reemplazaría en esta gira, admito que tenía dudas sobre el resultado de esa apuesta. No por cuestionar al histórico frontman de Massacre, sino por ver si lograría acoplarse bien al grupo.

@@ -3,7 +3,7 @@ title: "Cobertura: Squash Bowels en Gier (13-8-2026)"
 date: 2026-09-01
 layout: article.njk
 image: "/assets/images/shows/2026/squashbowels.jpg"
-tags: ["portada", "cobertura"]
+tags: ["portada", "show", "cobertura"]
 ---
 
 La leyenda del goregrind polaco, activa desde 1994, se presentó en Gier Music Club de Buenos Aires como parte de la primera edición del **Eterno Grind Death Fest**. 

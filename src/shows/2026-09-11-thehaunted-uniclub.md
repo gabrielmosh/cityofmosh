@@ -3,7 +3,7 @@ title: "Video: The Haunted en Uniclub (11-9-2026)"
 date: 2026-09-17
 layout: article.njk
 image: "/assets/images/shows/2026/thehaunted-uniclub.jpg"
-tags: ["portada", "cobertura"]
+tags: ["portada", "show"]
 ---
 Luego de 18 años de espera, **THE HAUNTED** volvió a la Argentina, esta vez con Marco Aro en la voz.
 

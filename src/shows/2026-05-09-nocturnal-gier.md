@@ -3,7 +3,7 @@ title: "Cobertura: Nocturnal en Gier (9-5-2026)"
 date: 2026-05-12
 layout: article.njk
 image: "/assets/images/shows/2026/nocturnal-gier1.webp"
-tags: ["portada", "cobertura"]
+tags: ["portada", "show", "cobertura"]
 ---
 
 El pasado sábado 9 de mayo la banda alemana **Nocturnal** se presentó por segunda vez en nuestro país, en el local **Gier** del barrio de Colegiales.

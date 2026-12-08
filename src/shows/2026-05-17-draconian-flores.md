@@ -3,7 +3,7 @@ title: "Cobertura: Draconian en el Teatro Flores (17-5-2026)"
 date: 2026-05-24
 layout: article.njk
 image: "/assets/images/shows/2026/draconian_20260517_213531.webp"
-tags: ["portada", "cobertura"]
+tags: ["portada", "show", "cobertura"]
 ---
 
 Domingo histórico en Argentina. Por primera vez en la historia de nuestro país, **Draconian** visitaba suelo argentino para presentarse en el mítico Teatro Flores.

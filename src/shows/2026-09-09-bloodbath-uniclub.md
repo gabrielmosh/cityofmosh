@@ -3,7 +3,7 @@ title: "Video: Bloodbath en Uniclub (9-9-2026)"
 date: 2026-09-11
 layout: article.njk
 image: "/assets/images/shows/2026/bloodbath-uniclub.jpg"
-tags: ["portada", "cobertura"]
+tags: ["portada", "show"]
 ---
 
 Debut de **BLOODBATH** en Argentina.

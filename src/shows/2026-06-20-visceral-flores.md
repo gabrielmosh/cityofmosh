@@ -3,7 +3,7 @@ title: "Video: Visceral en el Teatro Flores (20-6-2026)"
 date: 2026-06-24
 layout: article.njk
 image: "/assets/images/shows/2026/visceral-flores.jpg"
-tags: ["portada", "cobertura"]
+tags: ["portada", "show"]
 ---
 
 **Visceral** volvió a los escenarios para cerrar el festejo por los 32 años de Icarus Music.

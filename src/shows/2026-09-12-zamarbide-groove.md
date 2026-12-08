@@ -3,7 +3,7 @@ title: "Video: Zamarbide en Groove (12-9-2026)"
 date: 2026-09-19
 layout: article.njk
 image: "/assets/images/shows/2026/zamarbide-groove.jpg"
-tags: ["portada", "cobertura"]
+tags: ["portada", "show"]
 ---
 
 El pasado sábado 12/9, Beto Zamarbide se presentó en Groove con la excusa de festejar los 40 años de "El fin de los inicuos".
