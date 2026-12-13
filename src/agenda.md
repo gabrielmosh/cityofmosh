@@ -68,11 +68,12 @@ tags: agenda
 * 16/4 - Wildhearts @ Liverpool Club
 * 18/4 - Till Lindemann @ Estadio Obras
 * 19/4 - Hammerfall @ Teatro Flores
+* 20/4 - Lacuna Coil @ Teatro Flores
 * 21/4 - Beast in Black @ Teatro Flores
 * 22/4 - Kanonenfieber @ El Teatrito
 * 22/4 - Quiet Riot @ Teatro Flores
 * 25/4 - Floor Jansen @ Teatro Flores
-* 26/4 - KK's Priest / Tailgunner @ Teatro Flores
+* 26/4 - KK's Priest / Metal Church / Tailgunner @ Teatro Flores
 
 </details>
 
@@ -83,6 +84,7 @@ MAYO 2027
 4/5 - Rhapsody of Fire / Masterplan @ Uniclub
 
 JUNIO 2027
+11/6 - Tarja
 12/6 - Rhapsody of Fire @ C Art Media
 
 SEPTIEMBRE 2027
