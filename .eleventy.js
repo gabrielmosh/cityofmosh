@@ -44,6 +44,12 @@ module.exports = function (eleventyConfig) {
     return `<a href="https://instagram.com/${cleanUsername}" target="_blank" rel="noopener noreferrer" class="instagram-link">${text}</a>`;
   });
 
+  eleventyConfig.addShortcode("extlink", function (url, label, extraClass = "") {
+    const safeText = label || url;
+    const classAttr = extraClass ? ` class="${extraClass}"` : "";
+    return `<a href="${url}"${classAttr} target="_blank" rel="noopener noreferrer">${safeText}</a>`;
+  });
+
   eleventyConfig.addFilter("date", function (value, format = "dd 'de' MMMM 'de' yyyy") {
     return new Date(value).toLocaleDateString("es-AR", {
       day: "2-digit",
