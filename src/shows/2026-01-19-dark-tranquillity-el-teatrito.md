@@ -3,10 +3,10 @@ title: "Cobertura: Dark Tranquillity en El Teatrito (19-1-2026)"
 date: 2026-01-22
 layout: article.njk
 image: "/assets/images/shows/2026/dt-2026.jpg"
-tags: ["portada", "cobertura"]
+tags: ["portada", "show", "cobertura"]
 ---
 
-Lunes a la noche en Buenos Aires y un Teatrito casi colmado estaba listo para recibir a los suecos. Esta vez vinieron para celebrar dos de sus mejores discos: **The Gallery** y **Character**, que cumplian 30 y 20 años respectivamente.
+Lunes a la noche en Buenos Aires y un Teatrito casi colmado estaba listo para recibir a los suecos. Esta vez vinieron para celebrar dos de sus mejorescobertura discos: **The Gallery** y **Character**, que cumplian 30 y 20 años respectivamente.
 
 El show se dividió en tres partes.  
 La primera dio inicio con **Punish My Heaven** y les fueron pegando temas de ese discazo que es The Gallery.  
