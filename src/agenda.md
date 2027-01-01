@@ -8,10 +8,15 @@ tags: agenda
 <details open>
 <summary>ENERO 2027</summary>
 
+* 2/1 - Critical Fear @ Espacio Rincón
+* 3/1 - Critical Fear @ La Cantina Rock (Moreno)
+* 8/1 - Azotador @ Mondo Bizarro (José C. Paz)
 * 9/1 - {% extlink "https://alpogo.com/evento/azotador-thrash-metal-desde-bolivia-30634", "Azotador @ Club V" %}
+* 
 * 13/1 - Avatar @ Teatro Flores
 * 14/1 - Geoff Tate @ Teatro Vorterix
 * 15/1 - Rush @ Movistar Arena
+* 15/1 - Azotador @ Club Santa Ana (Tucumán)
 * 19/1 - Hellripper @ Uniclub
 * 20/1 - Blaze Bayley @ Centro Gallego, Comodoro Rivadavia
 * 21/1 - Blaze Bayley @ Uniclub
